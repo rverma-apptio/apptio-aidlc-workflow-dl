@@ -1,0 +1,10 @@
+artifact: datadrop-key-restriction
+published_at: 2026-07-08T15:13:48Z
+publish_method: shell
+source:
+  branch: CONNECT-9332
+  sha: fc5568b37fe0b9142d4948a53fa60e014e81b29f
+  central_repo: apptio-aidlc-workflow-dl
+published_files:
+  - requirements.md
+  - application-design/application-design.md
